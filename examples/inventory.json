@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "title": "Fictional skill collection",
+  "generated_at": "2026-11-29T00:00:00Z",
+  "skills": [
+    {
+      "id": "outline-a",
+      "name": "Outline Builder",
+      "description": "Fictional catalogue entry for exploring duplicate groups.",
+      "source": "Sample kit",
+      "location": "sample-kit/outline/SKILL.md",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "outline-b",
+      "name": "outline builder",
+      "description": "Fictional catalogue entry for exploring duplicate groups.",
+      "source": "Workshop pack",
+      "location": "workshop/outline/SKILL.md",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "review-a",
+      "name": "Review Notes",
+      "description": "Fictional catalogue entry for exploring duplicate groups.",
+      "source": "Sample kit",
+      "location": "sample-kit/review/SKILL.md",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "id": "review-b",
+      "name": "Review Notes",
+      "description": "Fictional catalogue entry for exploring duplicate groups.",
+      "source": "Workshop pack",
+      "location": "workshop/review/SKILL.md",
+      "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "id": "welcome",
+      "name": "Welcome Writer",
+      "description": "Fictional catalogue entry for exploring duplicate groups.",
+      "source": "Sample kit",
+      "location": "sample-kit/welcome/SKILL.md",
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    {
+      "id": "draft-a",
+      "name": "Draft Helper",
+      "description": "Fictional catalogue entry for exploring duplicate groups.",
+      "source": "Workshop pack",
+      "location": "workshop/draft/SKILL.md",
+      "sha256": null
+    },
+    {
+      "id": "draft-b",
+      "name": "Draft Helper",
+      "description": "Fictional catalogue entry for exploring duplicate groups.",
+      "source": "Archive sample",
+      "location": "archive/draft/SKILL.md",
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ]
+}
