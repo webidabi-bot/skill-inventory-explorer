@@ -4,9 +4,17 @@ A read-only browser catalogue for recorded skill inventories. Open JSON, search 
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Version](https://img.shields.io/badge/version-0.1.0-brightgreen.svg)](https://github.com/webidabi-bot/skill-inventory-explorer/releases/tag/v0.1.0)
 
+**[Try the browser demo](https://webidabi-bot.github.io/skill-inventory-explorer/)** · [Download v0.1.0](https://github.com/webidabi-bot/skill-inventory-explorer/releases/tag/v0.1.0) · [Report an issue](https://github.com/webidabi-bot/skill-inventory-explorer/issues)
+
 ![Skill Inventory Explorer with fictional catalogue entries](docs/screenshots/overview.png)
 
 Understand overlaps in a recorded skill collection without installing or running anything. Bring a compatible JSON inventory to inspect descriptions, sources, recorded locations, and same-name groups.
+
+## Live demo
+
+**[Open Skill Inventory Explorer in your browser](https://webidabi-bot.github.io/skill-inventory-explorer/)**
+
+Explore the fictional collection or open your own compatible JSON. Search, filter, inspect recorded hashes, and follow same-name peers. Files remain in your browser and are not uploaded. No installation or account is required.
 
 ## Features
 
@@ -140,3 +148,7 @@ Report reproducible bugs through [GitHub issues](https://github.com/webidabi-bot
 ## License
 
 [MIT](LICENSE). Copyright 2026 Skill Inventory Explorer contributors.
+
+## Hosting
+
+GitHub Pages deploys from `main` after tests pass. Only the app files and fictional example are published as the site. The hosted viewer supports the same local JSON loading and browsing as the local app.
