@@ -2,13 +2,30 @@
 
 A read-only browser catalogue for recorded skill inventories. Open JSON, search records, inspect details, and explore same-name entries using supplied SHA-256 hashes. No installation, activation, execution, filesystem scanning, or backend.
 
-**v0.1 clean release candidate. Not published; select a distribution license before publication.**
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Version](https://img.shields.io/badge/version-0.1.0-brightgreen.svg)](https://github.com/webidabi-bot/skill-inventory-explorer/releases/tag/v0.1.0)
+
+![Skill Inventory Explorer with fictional catalogue entries](docs/screenshots/overview.png)
+
+Understand overlaps in a recorded skill collection without installing or running anything. Bring a compatible JSON inventory to inspect descriptions, sources, recorded locations, and same-name groups.
+
+## Features
+
+- **Local JSON loading:** validate a complete inventory before replacing the current view.
+- **Search and filters:** combine text search, source labels, and duplicate categories.
+- **Derived duplicate groups:** unique names, matching hashes, conflicting hashes, and incomplete evidence.
+- **Details and peers:** inspect recorded SHA-256 values and navigate same-name entries.
+- **Safe display:** user content and locations remain plain text.
+- **Clear recovery:** invalid imports retain the previous inventory and filters.
+- **Responsive interface:** keyboard-accessible details and mobile cards.
+- **No dependencies:** no backend, packages, build step, account, or runtime integrations.
 
 ## Run locally
 
 Serve this folder over HTTP, for example with Python 3:
 
 ```sh
+git clone https://github.com/webidabi-bot/skill-inventory-explorer.git
+cd skill-inventory-explorer
 python3 -m http.server 8118 --bind 127.0.0.1
 ```
 
@@ -77,3 +94,49 @@ Five groups cover validation and limits, hash normalization, all duplicate class
 ## Limits
 
 Read-only JSON snapshots. No content hashing, filesystem access, installation, execution, edits, exports, accounts, storage, automatic refresh, or service connections. No skill files are distributed with the app. Recorded hashes and snapshot timestamps are supplied evidence, not independent verification.
+
+## Screenshots
+
+All screenshots use the bundled fictional collection. Example hashes and locations are illustrative and do not identify real skill files.
+
+### Entry details and same-name peers
+
+![Recorded hash and duplicate peers in the details dialog](docs/screenshots/details.png)
+
+### Mobile layout
+
+<img src="docs/screenshots/mobile.png" alt="Skill Inventory Explorer on a narrow screen" width="390">
+
+## Privacy and evidence
+
+The app reads chosen JSON in browser memory. It does not upload data, access recorded paths, calculate file hashes, fetch skill contents, or connect to a runtime. The only app data request loads the fictional bundled example. There is no telemetry, persistent browser storage, or automatic refresh. Closing or refreshing clears the imported inventory.
+
+Duplicate labels describe recorded metadata only. Matching hashes are not a security review or proof of activation. Differing hashes indicate different supplied values, not necessarily an error that should be resolved by deleting a file.
+
+## Troubleshooting
+
+- **The app does not load:** serve the directory over HTTP and keep the terminal open. Opening the HTML directly is unsupported.
+- **Port already in use:** choose another port in the server command and browser URL.
+- **JSON rejected:** check the schema, required fields, size, date format, unique IDs, and hash syntax above. Unsupported fields, including precomputed duplicate flags, are rejected.
+- **No search results:** clear filters. Source filters use exact source labels; text search ignores case.
+- **Two names are not grouped:** grouping trims outer whitespace and lowercases names, but preserves internal spaces and punctuation. Different names are not grouped solely because their hashes match.
+- **Incomplete hash group:** provide recorded hashes in your source inventory if available. The viewer cannot calculate or verify them.
+- **Counts differ from expected groups:** summary cards count entries in each category, not distinct groups. Same-name peers remain available in details even when excluded by filters.
+
+## Project structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html`, `styles.css` | Catalogue, details dialog, and responsive layout |
+| `app.js` | File loading, filtering controls, detail navigation, and safe rendering |
+| `inventory.js` | Validation, normalization, duplicate analysis, and filtering |
+| `examples/inventory.json` | Fictional sample covering all duplicate categories |
+| `tests/inventory.test.js` | Validation and duplicate-analysis regression checks |
+
+## Contributing
+
+Report reproducible bugs through [GitHub issues](https://github.com/webidabi-bot/skill-inventory-explorer/issues). Share fictional or redacted records and reproduction steps. Run `npm test` before submitting a focused pull request. Do not attach private inventories or skill contents.
+
+## License
+
+[MIT](LICENSE). Copyright 2026 Skill Inventory Explorer contributors.

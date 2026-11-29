@@ -1,6 +1,6 @@
 # v0.1 local review
 
-Independent, read-only skill catalogue. No publication or license selection included.
+Independent, read-only skill catalogue. This document records the v0.1 review scope and limitations.
 
 The catalogue browsing and detail interaction were separated from metadata-editing APIs, runtime controls, fixed source categories, private paths, and the original inventory. Duplicate categories are derived from normalized names and recorded hashes, not trusted from imported flags. Examples are fictional.
 

@@ -1,1 +1,18 @@
-{"name":"skill-inventory-explorer","version":"0.1.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js"},"engines":{"node":">=22"}}
+{
+  "name": "skill-inventory-explorer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "description": "A read-only browser skill catalogue with JSON loading, duplicate groups, and recorded-hash details.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webidabi-bot/skill-inventory-explorer.git"
+  }
+}
