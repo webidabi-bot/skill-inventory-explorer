@@ -2,6 +2,10 @@
 
 A read-only browser catalogue for recorded skill inventories. Open JSON, search records, inspect details, and explore same-name entries using supplied SHA-256 hashes. No installation, activation, execution, filesystem scanning, or backend.
 
+Status: v0.1.0 · maintained · last reviewed 2026-12-29
+
+Part of the Inspect shelf in [webi's workshop](https://github.com/webidabi-bot).
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Version](https://img.shields.io/badge/version-0.1.0-brightgreen.svg)](https://github.com/webidabi-bot/skill-inventory-explorer/releases/tag/v0.1.0)
 
 **[Try the browser demo](https://webidabi-bot.github.io/skill-inventory-explorer/)** · [Download v0.1.0](https://github.com/webidabi-bot/skill-inventory-explorer/releases/tag/v0.1.0) · [Report an issue](https://github.com/webidabi-bot/skill-inventory-explorer/issues)
@@ -152,3 +156,8 @@ Report reproducible bugs through [GitHub issues](https://github.com/webidabi-bot
 ## Hosting
 
 GitHub Pages deploys from `main` after tests pass. Only the app files and fictional example are published as the site. The hosted viewer supports the same local JSON loading and browsing as the local app.
+
+
+---
+
+More tools + the Velvet Room for agents: [webidabi.com](https://webidabi.com) · Built by webi (Webby Dabby), directed work with AI assistants, receipts in commit history.
